@@ -5,7 +5,6 @@
 
 ## Claude Code接入其他模型
 
-- [Claude Code 換成了Kimi K2.5後，我再也回不去了](https://codelove.tw/@tony/post/qZQQEa)
 - [在第三方 Coding Agent 中使用 | Kimi Code 文档](https://www.kimi.com/code/docs/more/third-party-agents.html)
 - [Claude Code Router](https://musistudio.github.io/claude-code-router/)
 - [Claude Code - Overview - Z.AI DEVELOPER DOCUMENT](https://docs.z.ai/devpack/tool/claude)
