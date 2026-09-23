@@ -1,7 +1,9 @@
 
-- 使用新版本時 npm 安裝的packages會消失
+- 更換版本時 npm 安裝的packages會消失
 
 ## Linux
+
+[nvm-sh/nvm](https://github.com/nvm-sh/nvm#install--update-script)
 
 - 列出可用 long-term 版本  
   `nvm list-remote --lts`
