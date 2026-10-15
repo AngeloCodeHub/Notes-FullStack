@@ -4,13 +4,12 @@
 2. 事前準備
    實體路徑與網址分開思考
    Next.JS與webpack兩者都可使用static export直接build檔案交由檔案系統直接掛載處理，以下介紹兩種方式
-2. 啟用 Apache 模組
-   proxy_module modules/mod_proxy.so
-   proxy_http_module modules/mod_proxy_http.so
-   proxy_wstunnel_module modules/mod_proxy_wstunnel.so
-3. <http://localhost> 為首頁放置WordPress官網
-4. 重要：網址映射要一致（基底要一致），<http://localhost/app> 代理 <http://localhost:3000/app>
-5. [反向代理apache不會觸發webpack HMR須配置websocket](https://docs.google.com/document/d/1CANLVV-K_gKw4Ei038Q7VjOEQF5otU86bmsU2grODy4?usp=drive_fs)
+3. 啟用 Apache 模組  
+   proxy_module modules/mod_proxy.so  
+   proxy_http_module modules/mod_proxy_http.so  
+4. <http://localhost> 為首頁放置WordPress官網
+5. 重要：網址映射要一致（基底要一致），<http://localhost/app> 代理 <http://localhost:3000/app>
+6. [反向代理apache不會觸發webpack HMR須配置websocket](https://docs.google.com/document/d/1CANLVV-K_gKw4Ei038Q7VjOEQF5otU86bmsU2grODy4?usp=drive_fs)
 
     Wamp新增一個vhost
 
@@ -41,7 +40,7 @@
     </VirtualHost>
     ```
 
-5. Next.JS設定app為basepath
+7. Next.JS設定app為basepath
 
     反向代理到此步驟就可以，如要代理靜態網站繼續步驟五
     可以使用 Location 指令來更精細地控制代理規則。
@@ -56,8 +55,8 @@
     export default nextConfig;
     ```
 
-6. 重啟Apache
-7. webpack config（static靜態匯出的方法）
+8. 重啟Apache
+9. webpack config（static靜態匯出的方法）
 
     ```ts
     // 實體檔案
