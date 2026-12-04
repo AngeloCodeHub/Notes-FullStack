@@ -6,7 +6,8 @@
 
 ## Linux
 
-[nvm-sh/nvm](https://github.com/nvm-sh/nvm#install--update-script)
+[nvm-sh/nvm](https://github.com/nvm-sh/nvm#install--update-script)   
+基於bash寫的，不能使用pwsh
 
 - 列出可用 long-term 版本  
   `nvm list-remote --lts`
@@ -20,3 +21,12 @@
   `nvm uninstall v24.20.0`
 
 ## Winodws
+
+[NVM for Windows](https://nvm-windows.com/)
+
+- 升級 nvm-Windows  
+  `nvm upgrade`
+- 列出 long-term  
+  `nvm ls releases`
+- 安裝  
+  `nvm install 24.22.0`
