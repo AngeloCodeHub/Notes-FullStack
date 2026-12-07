@@ -1,7 +1,6 @@
 # nvm 使用筆記
 
 - 更換版本時 npm 安裝的packages會消失  
-  @fission-ai/openspec  
   @ghgrab/ghgrab
 
 ## Linux
@@ -30,3 +29,5 @@
   `nvm ls releases`
 - 安裝  
   `nvm install 24.22.0`
+- 使用指定版本  
+  `nvm use 26.14.0`
