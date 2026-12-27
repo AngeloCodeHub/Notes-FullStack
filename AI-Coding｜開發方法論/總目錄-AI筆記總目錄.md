@@ -12,7 +12,7 @@
 ## Coding工具（CLI、IDE）
 
 - [[GitHub-Copilot]]
-- [Claude-Code](Claude-Code.md)
+- [ClaudeCode](ClaudeCode.md)
 - [[Antigravity]]
 - [Kiro](Kiro.md)
 - OpenAI Codex（VSCode Ext｜Codex CLI）

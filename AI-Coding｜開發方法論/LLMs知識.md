@@ -1,5 +1,33 @@
 # LLMs 知識
 
+## Gemini
+
+這四個名字都是 Google 以化學元素命名的 Gemini 模型線（目前以 **Gemini 4** 家族為主，但 **Helium** 正式名稱沒有「4」），==主要差在**推理深度、速度、幻覺率與價格**，上下文視窗多落在 1M tokens 級距==。 [[1](https://aistudio.google.com/docs/choosing-a-model), [2](https://elite.cloud/zh/post/gemini-4-model-comparison/), [3](https://frankchen.tw/gemini-helium-release/), [4](https://bibigpt.co/zh-tw/features/gemini-4-models-explained)]
+
+四款重點對照
+
+|模型|API ID|定位與強項|參考價格（每百萬 token，輸入／輸出）|存取門檻|
+|---|---|---|---|---|
+|**Gemini 4 Carbon**|`gemini-4-carbon`|最重、最難的長週期任務、資安防禦、深度研究|$4.00 / $20.00（12/1 恢復原價）|付費 API；AI Studio / App 多限 Ultra 方案|
+|**Gemini 4 Neon**|`gemini-4-neon`|中階主力／高頻複雜任務、架構規劃、科學與長文件；部分第三方評測綜合分數甚至超車 Carbon|$3.00 / $15.00|付費 API；AI Studio / App 常見於 Pro、Ultra|
+|**Gemini Helium**|`gemini-helium`|12/18 發布，接替 Hydrogen 的高速/平行子代理主力，補回 `minimal` 思考檔|$1.50 / $7.50|免費與付費 API、AI Studio 皆可；App 端依方案開放|
+|**Gemini 4 Hydrogen**|`gemini-4-hydrogen`|首款 Gemini 4 Flash 檔（由 Carbon 改編），定價與 Helium 相同|$1.50 / $7.50|視通路而定（App 逐步由 Helium 接替，API 尚無明確停用日）|
+
+怎麼選比較省事
+
+- **日常大量工作、工具呼叫、平行子代理**：先用 **Helium**；新開 API 專案通常直接選它，既有 **Hydrogen** 依舊可用、不必急著砍。
+- **需要更強推理或寫作質感，但不想直接拉高帳單**：改用 **Neon**（常見搭配是 Neon/Carbon 規劃、Helium 執行）。
+- **Neon 也扛不住的超長程任務或資安/深度研究**：再上 **Carbon**（注意思考 token 會拉高實際帳單）。
+- **在意低幻覺率**：某些評測顯示高思考檔位的 **Hydrogen** 在事實幻覺指標上仍比 **Helium** 低，對精準度敏感的場景建議先抽測。 [[1](https://go9x.com/blog/best-gemini-model), [2](https://www.facebook.com/GoogleCloudTW/posts/gemini-helium-%E7%8F%BE%E5%B7%B2%E6%AD%A3%E5%BC%8F%E6%8E%A8%E5%87%BA%E9%81%A9%E7%94%A8%E6%96%BC%E5%90%84%E7%94%A2%E6%A5%AD%E4%BC%81%E6%A5%AD%E8%88%87%E9%96%8B%E7%99%BC%E4%BA%BA%E5%93%A1-helium-%E5%B0%88%E7%82%BA%E9%9C%80%E8%A6%81%E5%85%BC%E9%A1%A7%E9%AB%98%E9%80%9F%E8%88%87%E9%AB%98%E6%95%88%E7%9A%84%E9%AB%98%E9%A0%BB%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B%E5%B7%A5%E5%85%B7%E5%91%BC%E5%8F%AB%E8%88%87%E5%B9%B3%E8%A1%8C%E5%AD%90%E4%BB%A3%E7%90%86parallel-su/1621207450050364/), [3](https://elite.cloud/zh/post/gemini-4-model-comparison/), [4](https://frankchen.tw/gemini-helium-release/), [5](https://bibigpt.co/zh-tw/features/gemini-4-models-explained)]
+
+想看更細的選型或文件可參考 [BibiGPT 的 Gemini 4 與 Helium 比較](https://bibigpt.co/zh-tw/features/gemini-4-models-explained)、[勤英科技的 Gemini 4 模型比較](https://elite.cloud/zh/post/gemini-4-model-comparison/)，以及 [Google AI Studio 模型選擇說明](https://aistudio.google.com/docs/choosing-a-model)。 [[1](https://elite.cloud/zh/post/gemini-4-model-comparison/), [2](https://aistudio.google.com/docs/choosing-a-model), [3](https://bibigpt.co/zh-tw/features/gemini-4-models-explained)]
+
+如果你想挑出最適合的那一顆，可以補充：
+
+- 使用場景（**API 串接**、**Gemini App/AI Studio** 或 **Agent/多代理工作流**）
+- 最在意的指標（**單價**、**延遲** 或 **低幻覺率**）
+
+我可以幫你算大致的思考檔位與分工策略。
 ## Harness
 
 - [使用 Agent 的方式正在劇變：終於有系統性介紹 Harness 的專文了 | Facebook](https://www.facebook.com/groups/gaitech/permalink/1648427013008174)
@@ -46,10 +74,6 @@
 - [LM Studio - Local AI on your computer](https://lmstudio.ai/)
 - [any-llm platform: Simplified management and analytics for LLM providers](https://any-llm.ai/)
 - [Unsloth - Train and Run Models Locally](https://unsloth.ai/)
-
-## 官方原廠
-
-- Grok
 
 ## Notes
 

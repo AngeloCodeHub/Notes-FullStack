@@ -2,36 +2,33 @@
 
 - plugin可以安裝在project嗎?  
   A：可以，`claude plugin i --scope project` 
+- 一個 seesion 中途更換模型記憶會流失嗎?
+- effort差異(token)
+- 開新 session 是否會比較省token
+  A：不一定
+- Automemory
 
-## Claude Code接入其他模型
+## 常用指令(slash)
 
-- [在第三方 Coding Agent 中使用 | Kimi Code 文档](https://www.kimi.com/code/docs/more/third-party-agents.html)
-- [Claude Code Router](https://musistudio.github.io/claude-code-router/)
-- [Claude Code - Overview - Z.AI DEVELOPER DOCUMENT](https://docs.z.ai/devpack/tool/claude)
-- [Qwen3-Coder](https://qwen.ai/blog?id=qwen3-coder)
-- [Integration with Claude Code | OpenRouter | Documentation](https://openrouter.ai/docs/guides/coding-agents/claude-code-integration)
-- [Claude Code - Ollama](https://docs.ollama.com/integrations/claude-code)
-- [Claude Code with Qwen Models for Free | by Areejzaheer | Medium](https://medium.com/@areejzaheer96/claude-code-with-qwen-models-for-free-09679f1d3fff)
+- help：幫助
+- agent：建立 agent  
+- status：顯示使用狀態  
+- context：上下文額度
+- clear：new session
+- memory：查看 memory
+  Automemory
 
-## 常用指令
+## 快捷鍵
 
-- 建立 agent  
-  `/agent`
-- 顯示使用狀態  
-  `/status`
+- 
 
 ## 設定檔位置
 
-- opencode 0AUTH、API位置  
-  `~\.local\share\opencode\auth.json`
-- opencode設定檔位置（使用者）  
-  `~/.config/opencode/opencode.json`  
-  設定檔位置（專案）  
-  `/.opencode/opencode.json`
+- 
 
 ## 筆記
 
-- opencode 可以使用 CLAUDE.MD
+- 每一個 New Session有自己的上下文.
 - [agentic loop](https://code.claude.com/docs/en/how-claude-code-works#the-agentic-loop)
 - built-in tools
 - Claude code 沒有刪除session指令，可以選擇session然後clear
@@ -58,3 +55,13 @@
 - [BMAD 終極用法，搭配 Claude Code | Facebook](https://www.facebook.com/groups/366863238003058/permalink/1511876523501718)
 - [Claude Code Sub-agents 使用最佳實踐：20 小時測試後的經驗分享 | Cash Wu Geek](https://blog.cashwu.com/blog/2025/claude-code-sub-agents-best-practices)
 - [Claude Code 教學：5 分鐘完成安裝與第一個任務 | WenHao Yu](https://yu-wenhao.com/zh-TW/blog/claude-code-tutorial)
+
+## Claude Code接入其他模型
+
+- [在第三方 Coding Agent 中使用 | Kimi Code 文档](https://www.kimi.com/code/docs/more/third-party-agents.html)
+- [Claude Code Router](https://musistudio.github.io/claude-code-router/)
+- [Claude Code - Overview - Z.AI DEVELOPER DOCUMENT](https://docs.z.ai/devpack/tool/claude)
+- [Qwen3-Coder](https://qwen.ai/blog?id=qwen3-coder)
+- [Integration with Claude Code | OpenRouter | Documentation](https://openrouter.ai/docs/guides/coding-agents/claude-code-integration)
+- [Claude Code - Ollama](https://docs.ollama.com/integrations/claude-code)
+- [Claude Code with Qwen Models for Free | by Areejzaheer | Medium](https://medium.com/@areejzaheer96/claude-code-with-qwen-models-for-free-09679f1d3fff)

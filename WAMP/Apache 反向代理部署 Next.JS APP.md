@@ -13,7 +13,7 @@
 
     Wamp新增一個vhost
 
-    ```conf
+    ```ini
     <VirtualHost *:80>
     ServerName test
     DocumentRoot "d:/workspace/wordpress"

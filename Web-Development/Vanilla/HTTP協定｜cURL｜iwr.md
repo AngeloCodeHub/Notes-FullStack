@@ -1,5 +1,5 @@
 
-## Tutorial
+## Fetch Tutorial
 
 - （影音07:58）[Fetch API JavaScript in Easiest way | Fetch API Tutorial](https://www.youtube.com/watch?v=Pnlt1NiBt68)
 - （影音）[NextJS MySQL example. Get MySQL data into a react app using Node JS](https://www.youtube.com/watch?v=aprLiG34b50)
@@ -15,7 +15,8 @@
 
 - 下載檔案  
   `curl -O -L https://example.com/a.zip`
-
+- 看是否為http/2，header  
+  `curl -I --http2 http://localhost`
 ## Notes
 
 - 程式或系統透過API互相溝通
@@ -30,6 +31,16 @@
   - [Functions: fetch | Next.js](https://nextjs.org/docs/app/api-reference/functions/fetch)｜從Web APis擴充而來，而非瀏覽器原生Web APis，並且可直接在Server端使用.所有原生的功能都可以使用，並擴充了一些功能如option.cache等功能  
   - [Fetch - Bun](https://bun.com/docs/runtime/networking/fetch)
 - Javascript 套件：[Axios](https://axios-http.com/)、[SWR](https://swr.vercel.app/)
+
+## http版本
+
+- [HTTP/3 傳輸協議 - QUIC 原理簡介. | Medium](https://medium.com/@chester.yw.chu/http-3-%E5%82%B3%E8%BC%B8%E5%8D%94%E8%AD%B0-quic-%E7%B0%A1%E4%BB%8B-5f8806d6c8cd)
+- [你的網站升級到 HTTP/2 了嗎？ - ALPHA Camp](https://tw.alphacamp.co/blog/2016-07-12-http2)
+- [全球已有25.5%網站採用HTTP/3 | iThome](https://www.ithome.com.tw/news/152044)
+- [HTTP/2 從零到一. 介紹 HTTP 一路以來的演進，以及 HTTP/2… | by Even Chang | Medium](https://hieven.medium.com/http-2-%E5%BE%9E%E9%9B%B6%E5%88%B0%E4%B8%80-be221087cd35)
+- [http status code](https://www.facebook.com/reel/1421419782756133)
+- [HTTP/1.1、HTTP/2 和 HTTP/3 仍然在使用中。什麼變了，三個連接總是更快嗎？](https://www.facebook.com/reel/1695463508687846)
+- [\[Day16\] 簡單搞懂HTTP1.X / HTTP2 名詞解釋 - iT 邦幫忙::一起幫忙解決難題，拯救 IT 人的一天](https://ithelp.ithome.com.tw/articles/10301404)
 
 ## References
 
