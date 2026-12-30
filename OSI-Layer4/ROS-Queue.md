@@ -1,2 +1,3 @@
 
-- [理解 RouterOS 流控 Token Bucket 令牌桶 - MyBlog](https://www.irouteros.com/posts/4147)
+- [MikroTik Rate-Limit & Burst Calculator - MikroRadius](https://mikroradius.com/tools/mikrotik-burst-calculator)
+- [MikroTik Simple Queues & Bandwidth Management Guide](https://mikroradius.com/blog/how-to-set-up-bandwidth-management-using-simple-queues-on-mikrotik)
